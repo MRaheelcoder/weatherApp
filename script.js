@@ -10,7 +10,7 @@ const locationOutput = document.getElementById("location");
 const currentLocationText = document.getElementById("current-location-text");
 const coordinatesText = document.getElementById("coordinates-text");
 
-const API_KEY = "cfa195841feafa39d597030c8cbfaede";
+const API_KEY = "use_your_own_openweathermap_api_key_here";
 
 async function getCityFromCoords(lat, lon) {
   try {
