@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Weather App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <main class="card">
+
+        <header>
+            <h1>Weather App</h1>
+        </header>
+
+        <p id="info">Click the button to get weather updates for your current location.</p>
+
+        <!-- Controls -->
+        <div class="controls">
+            <button id="current-location-btn">Get My Location Weather</button>
+        </div>
+
+        <!-- Location Display -->
+        <div id="location-display" class="location-display">
+            <div class="location-info">
+                <span class="label">Your Location:</span>
+                <span id="current-location-text">Not detected yet</span>
+            </div>
+            <div class="location-info">
+                <span class="label">Coordinates:</span>
+                <span id="coordinates-text">N/A</span>
+            </div>
+        </div>
+
+        <!-- Weather Result Section -->
+        <section id="result">
+            <div class="weather-header">
+                <img id="weather-icon" src="" alt="weather icon" />
+                <div>
+                    <div id="location" class="label">Weather: N/A</div>
+                    <div id="weather-main" class="label">Conditions: N/A</div>
+                </div>
+            </div>
+
+            <div class="grid">
+                <div class="row">
+                    <div class="label">Temperature</div>
+                    <div id="main-temperature">N/A</div>
+                </div>
+
+                <div class="row">
+                    <div class="label">Feels Like</div>
+                    <div id="feels-like">N/A</div>
+                </div>
+
+                <div class="row">
+                    <div class="label">Humidity</div>
+                    <div id="humidity">N/A</div>
+                </div>
+
+                <div class="row">
+                    <div class="label">Wind Speed</div>
+                    <div id="wind">N/A</div>
+                </div>
+
+                <div class="row">
+                    <div class="label">Wind Gust</div>
+                    <div id="wind-gust">N/A</div>
+                </div>
+
+                <div class="row">
+                    <div class="label">Weather Icon</div>
+                    <div id="extra">Shown above</div>
+                </div>
+            </div>
+        </section>
+
+        <p class="note">Note: This app uses your current location to fetch weather data. Allow location access when prompted.</p>
+
+    </main>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
